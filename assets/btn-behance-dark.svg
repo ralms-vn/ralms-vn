@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 46" width="184" height="46" role="img" aria-label="Behance">
+  <rect x="1" y="1" width="182" height="44" rx="13" fill="#152036" stroke="#28426e" stroke-width="1.2"/>
+  <rect x="12" y="9" width="28" height="28" rx="8" fill="#1769ff"/>
+  <text x="26" y="28" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="800" fill="#ffffff" text-anchor="middle">Bē</text>
+  <text x="52" y="27.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14" font-weight="600" fill="#e8f0fb">Behance</text>
+  <path d="M161 19 l5 4 l-5 4" fill="none" stroke="#7c98ba" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

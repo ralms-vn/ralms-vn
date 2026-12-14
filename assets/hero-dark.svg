@@ -1,19 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="dnjiee_des_vn — Starlight Drift">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="dnjiee_des_vn — Starlight Drift">
   <defs>
     <linearGradient id="skyNight" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#0b1326"/>
       <stop offset="56%" stop-color="#14203d"/>
       <stop offset="100%" stop-color="#222d52"/>
     </linearGradient>
-    <radialGradient id="moonGlow" cx="78%" cy="32%" r="34%">
-      <stop offset="0%" stop-color="#e5f1ff" stop-opacity="0.46"/>
+    <radialGradient id="moonGlow" cx="76%" cy="30%" r="36%">
+      <stop offset="0%" stop-color="#e5f1ff" stop-opacity="0.48"/>
       <stop offset="32%" stop-color="#7eb8ff" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#14203d" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="aurora" x1="0" y1="0" x2="1" y2="0.2">
       <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
-      <stop offset="32%" stop-color="#38bdf8" stop-opacity="0.22"/>
-      <stop offset="60%" stop-color="#a78bfa" stop-opacity="0.2"/>
+      <stop offset="32%" stop-color="#38bdf8" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#a78bfa" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="hillFarN" x1="0" y1="0" x2="0" y2="1">
@@ -29,38 +29,42 @@
       <stop offset="100%" stop-color="#09111e"/>
     </linearGradient>
     <linearGradient id="glassCardN" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.09"/>
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.1"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0.03"/>
     </linearGradient>
     <mask id="crescent">
-      <rect width="900" height="280" fill="#ffffff"/>
-      <circle cx="714" cy="82" r="24" fill="#000000"/>
+      <rect width="900" height="300" fill="#ffffff"/>
+      <circle cx="696" cy="82" r="24" fill="#000000"/>
     </mask>
     <clipPath id="roundN">
-      <rect x="0" y="0" width="900" height="280" rx="20" ry="20"/>
+      <rect x="0" y="0" width="900" height="300" rx="22" ry="22"/>
     </clipPath>
     <style>
       .twinkle-a { animation: twinkle 3.6s ease-in-out infinite; }
       .twinkle-b { animation: twinkle 4.8s ease-in-out infinite 1.2s; }
       .pulse { animation: pulse 3.2s ease-in-out infinite; }
+      .spin-blades { transform-origin: 792px 173px; animation: spin 18s linear infinite; }
       @keyframes twinkle {
-        0%, 100% { opacity: 0.9; }
+        0%, 100% { opacity: 0.92; }
         50% { opacity: 0.25; }
       }
       @keyframes pulse {
         0%, 100% { opacity: 1; }
         50% { opacity: 0.45; }
       }
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
     </style>
   </defs>
 
   <g clip-path="url(#roundN)">
-    <!-- Sky -->
-    <rect width="900" height="280" fill="url(#skyNight)"/>
-    <rect width="900" height="280" fill="url(#moonGlow)"/>
+    <rect width="900" height="300" fill="url(#skyNight)"/>
+    <rect width="900" height="300" fill="url(#moonGlow)"/>
 
-    <!-- Soft aurora ribbon -->
-    <path d="M120 120 Q360 52 560 112 T900 74 L900 140 Q640 165 440 115 T120 156 Z" fill="url(#aurora)"/>
+    <!-- Aurora -->
+    <path d="M120 120 Q360 52 560 112 T900 74 L900 144 Q640 168 440 118 T120 158 Z" fill="url(#aurora)"/>
 
     <!-- Stars -->
     <g fill="#f1f6ff">
@@ -71,59 +75,88 @@
       <circle cx="816" cy="88" r="1.1" class="twinkle-a"/>
       <circle cx="848" cy="46" r="1.3" class="twinkle-b"/>
       <circle cx="624" cy="128" r="1" class="twinkle-b"/>
-      <circle cx="752" cy="138" r="1.2" class="twinkle-a"/>
-      <circle cx="802" cy="148" r="0.9" class="twinkle-b"/>
-      <circle cx="496" cy="34" r="1.1" class="twinkle-a"/>
-      <circle cx="430" cy="44" r="0.9" class="twinkle-b"/>
-      <circle cx="318" cy="24" r="1.1" class="twinkle-a"/>
-      <circle cx="860" cy="124" r="1.2" class="twinkle-a"/>
+      <circle cx="748" cy="136" r="1.2" class="twinkle-a"/>
+      <circle cx="834" cy="134" r="1" class="twinkle-b"/>
+      <circle cx="496" cy="24" r="1.1" class="twinkle-a"/>
+      <circle cx="318" cy="20" r="1.1" class="twinkle-a"/>
+      <circle cx="866" cy="112" r="1.2" class="twinkle-a"/>
     </g>
 
-    <!-- Delicate shooting star -->
+    <!-- Shooting star -->
     <line x1="654" y1="30" x2="594" y2="52" stroke="#dcecff" stroke-width="1.2" stroke-linecap="round" opacity="0.45"/>
 
     <!-- Crescent moon -->
-    <circle cx="702" cy="90" r="28" fill="#eef5ff" mask="url(#crescent)" opacity="0.95"/>
+    <circle cx="684" cy="90" r="28" fill="#eef5ff" mask="url(#crescent)" opacity="0.95"/>
 
-    <!-- Rolling hills -->
-    <path d="M0 218 Q180 176 380 212 T760 198 T900 206 L900 280 L0 280 Z" fill="url(#hillFarN)"/>
-    <path d="M0 232 Q230 196 470 228 T900 216 L900 280 L0 280 Z" fill="url(#hillMidN)"/>
-    <path d="M0 248 Q190 228 420 246 T900 238 L900 280 L0 280 Z" fill="url(#hillNearN)"/>
+    <!-- Hills -->
+    <path d="M0 230 Q180 186 380 222 T760 206 T900 216 L900 300 L0 300 Z" fill="url(#hillFarN)"/>
 
-    <!-- Fireflies -->
-    <g fill="#f7c873">
-      <circle cx="628" cy="222" r="2" class="twinkle-a"/>
-      <circle cx="688" cy="208" r="1.6" class="twinkle-b"/>
-      <circle cx="764" cy="218" r="2.2" class="twinkle-a"/>
-      <circle cx="826" cy="204" r="1.5" class="twinkle-b"/>
+    <!-- Windmill silhouette at night -->
+    <g opacity="0.88">
+      <polygon points="783,214 788,172 796,172 801,214" fill="#182640"/>
+      <path d="M787,172 Q792,165 797,172 Z" fill="#101b30"/>
+      <rect x="790.5" y="184" width="3" height="4.5" rx="0.8" fill="#fbbf24" opacity="0.85"/>
+      <g class="spin-blades" stroke="#2c4166" stroke-linecap="round">
+        <line x1="792" y1="173" x2="792" y2="144" stroke-width="2"/>
+        <line x1="792" y1="173" x2="821" y2="173" stroke-width="2"/>
+        <line x1="792" y1="173" x2="792" y2="202" stroke-width="2"/>
+        <line x1="792" y1="173" x2="763" y2="173" stroke-width="2"/>
+        <rect x="793" y="147" width="5" height="19" rx="1" fill="#7eb8ff" fill-opacity="0.16" stroke="none"/>
+        <rect x="799" y="174" width="19" height="5" rx="1" fill="#7eb8ff" fill-opacity="0.16" stroke="none"/>
+        <rect x="786" y="180" width="5" height="19" rx="1" fill="#7eb8ff" fill-opacity="0.16" stroke="none"/>
+        <rect x="766" y="167" width="19" height="5" rx="1" fill="#7eb8ff" fill-opacity="0.16" stroke="none"/>
+      </g>
+      <circle cx="792" cy="173" r="2.4" fill="#fde68a"/>
     </g>
 
-    <!-- Frosted dark glass veil -->
-    <rect x="44" y="42" width="510" height="196" rx="18" fill="url(#glassCardN)" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+    <path d="M0 246 Q230 208 470 242 T900 228 L900 300 L0 300 Z" fill="url(#hillMidN)"/>
+    <path d="M0 264 Q190 242 420 262 T900 252 L900 300 L0 300 Z" fill="url(#hillNearN)"/>
+
+    <!-- Warm fireflies -->
+    <g fill="#f7c873">
+      <circle cx="628" cy="240" r="2" class="twinkle-a"/>
+      <circle cx="688" cy="224" r="1.6" class="twinkle-b"/>
+      <circle cx="764" cy="236" r="2.2" class="twinkle-a"/>
+      <circle cx="836" cy="222" r="1.5" class="twinkle-b"/>
+    </g>
+
+    <!-- Frosted dark glass editorial card -->
+    <rect x="34" y="32" width="522" height="236" rx="20" fill="url(#glassCardN)" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1.2"/>
 
     <!-- Status eyebrow -->
-    <circle cx="74" cy="76" r="4.2" fill="#4fd1a5" class="pulse"/>
-    <text x="86" y="80" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#a8c2e0">
+    <circle cx="66" cy="66" r="4.2" fill="#4fd1a5" class="pulse"/>
+    <text x="79" y="70" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#a8c2e0">
       HANOI, VIETNAM  ·  OPEN FOR FREELANCE
     </text>
 
     <!-- Wordmark -->
-    <text x="70" y="138" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-1.2" fill="#f1f5fb">
+    <text x="62" y="122" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-1.2" fill="#f1f5fb">
       dnjiee_des_vn
     </text>
 
-    <!-- Subtitle -->
-    <text x="72" y="170" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#c9d9ee">
+    <!-- Bilingual subtitle -->
+    <text x="64" y="154" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="600" fill="#c9d9ee">
       Graphic  ·  Interior  ·  Motion 2D &amp; 3D Designer
     </text>
-    <text x="72" y="196" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#95adc9">
-      Crafting quiet visuals, thoughtful spaces &amp; gentle motion.
+    <text x="64" y="178" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#95adc9">
+      Quiet visuals, thoughtful spaces &amp; gentle motion — Thiết kế giàu cảm xúc.
     </text>
-    <text x="72" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.6" fill="#7c96b4">
-      @ralms-vn  —  starlight drift edition
-    </text>
+
+    <!-- Discipline glass pills -->
+    <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#dbe8f8">
+      <rect x="64" y="202" width="136" height="30" rx="15" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.16"/>
+      <circle cx="81" cy="217" r="3.5" fill="#38bdf8"/>
+      <text x="92" y="221">Visual &amp; Brand</text>
+
+      <rect x="210" y="202" width="136" height="30" rx="15" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.16"/>
+      <circle cx="227" cy="217" r="3.5" fill="#f59e0b"/>
+      <text x="238" y="221">Interior &amp; 3D</text>
+
+      <rect x="356" y="202" width="144" height="30" rx="15" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.16"/>
+      <circle cx="373" cy="217" r="3.5" fill="#a78bfa"/>
+      <text x="384" y="221">Motion 2D / 3D</text>
+    </g>
   </g>
 
-  <!-- Crisp outer hairline -->
-  <rect x="0.5" y="0.5" width="899" height="279" rx="19.5" ry="19.5" fill="none" stroke="#ffffff" stroke-opacity="0.12"/>
+  <rect x="0.5" y="0.5" width="899" height="299" rx="21.5" ry="21.5" fill="none" stroke="#ffffff" stroke-opacity="0.14"/>
 </svg>

@@ -2,14 +2,14 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-    <img alt="dnjiee_des_vn — Graphic, Interior &amp; Motion Designer" src="./assets/hero-light.svg" width="100%">
+    <img alt="dnjiee_des_vn — Đồ hoạ, Nội thất &amp; Chuyển động" src="./assets/hero-light.svg" width="100%">
   </picture>
 </div>
 
 <br>
 
-> **EN —** Designer based in **Hanoi, Vietnam**, working across **graphic design**, **interior spaces**, and **2D / 3D motion**. I love blending calm atmospheres with thoughtful visual systems and interactive experiments.  
-> **VI —** Designer tại **Hà Nội, Việt Nam**, hoạt động ở các mảng **đồ hoạ**, **nội thất** và **motion 2D / 3D**. Yêu thích sự nhẹ nhàng, tinh tế trong từng khung hình và không gian.
+> **VI —** Designer tại **Hà Nội, Việt Nam**, làm việc ở các mảng **đồ hoạ**, **nội thất** và **chuyển động 2D / 3D**. Yêu thích vẻ đẹp trầm lắng, thủ công và giàu cảm xúc.  
+> **EN —** Designer based in **Hanoi, Vietnam**, working across **graphic design**, **interior spaces**, and **2D / 3D motion**, blending timeless craft with calm digital experiences.
 
 <br>
 
@@ -21,13 +21,13 @@
   </picture>
 </div>
 
-### ✦ Craft & Toolkit · Lĩnh vực & Công cụ
+### Lĩnh vực & Công cụ · Craft & Toolkit
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/toolkit-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/toolkit-light.svg">
-    <img alt="Disciplines &amp; Design Tools: Photoshop, Illustrator, After Effects, SketchUp, AutoCAD, Blender" src="./assets/toolkit-light.svg" width="100%">
+    <img alt="Photoshop, Illustrator, After Effects, SketchUp, AutoCAD, Blender" src="./assets/toolkit-light.svg" width="100%">
   </picture>
 </div>
 
@@ -41,11 +41,11 @@
   </picture>
 </div>
 
-### ✦ Featured Work · Dự án tiêu biểu
+### Dự án tiêu biểu · Featured Work
 
 **[Sunlit Vale & Starlight Drift](https://github.com/ralms-vn/antigravity-sunlit-starlight-theme)** — *Living Liquid Glass UI Theme*  
-A 20-minute celestial cycle that gently shifts through **Day → Sunset → Night → Dawn**, featuring frosted glass surfaces, a spinning Dutch windmill, swaying tulips, and an interactive companion.  
-*Giao diện kính mờ chuyển sắc 4 thời khắc (Ngày → Hoàng hôn → Đêm → Bình minh) nhẹ nhàng, có cối xay gió và hiệu ứng tương tác.*
+Giao diện kính mờ chuyển sắc 4 thời khắc (**Ngày → Hoàng hôn → Đêm → Bình minh**) nhẹ nhàng dành cho Antigravity.  
+*A 20-minute celestial cycle that shifts smoothly through Day, Sunset, Night, and Dawn with frosted glass surfaces and interactive motion.*
 
 <div align="center">
   <a href="https://github.com/ralms-vn/antigravity-sunlit-starlight-theme">
@@ -53,7 +53,7 @@ A 20-minute celestial cycle that gently shifts through **Day → Sunset → Nigh
   </a>
 </div>
 
-| ☀️ Day · *Sunlit Vale* | 🌇 Sunset · *Golden Hour* | 🌙 Night · *Starlight Drift* | 🌅 Dawn · *First Light* |
+| ☀️ Ngày · *Sunlit Vale* | 🌇 Hoàng hôn · *Golden Hour* | 🌙 Đêm · *Starlight Drift* | 🌅 Bình minh · *First Light* |
 | :---: | :---: | :---: | :---: |
 | <a href="https://github.com/ralms-vn/antigravity-sunlit-starlight-theme"><img src="https://raw.githubusercontent.com/ralms-vn/antigravity-sunlit-starlight-theme/main/docs/screenshots/day.png" alt="Day" width="100%"></a> | <a href="https://github.com/ralms-vn/antigravity-sunlit-starlight-theme"><img src="https://raw.githubusercontent.com/ralms-vn/antigravity-sunlit-starlight-theme/main/docs/screenshots/sunset.png" alt="Sunset" width="100%"></a> | <a href="https://github.com/ralms-vn/antigravity-sunlit-starlight-theme"><img src="https://raw.githubusercontent.com/ralms-vn/antigravity-sunlit-starlight-theme/main/docs/screenshots/night.png" alt="Night" width="100%"></a> | <a href="https://github.com/ralms-vn/antigravity-sunlit-starlight-theme"><img src="https://raw.githubusercontent.com/ralms-vn/antigravity-sunlit-starlight-theme/main/docs/screenshots/dawn.png" alt="Dawn" width="100%"></a> |
 
@@ -67,7 +67,7 @@ A 20-minute celestial cycle that gently shifts through **Day → Sunset → Nigh
   </picture>
 </div>
 
-### ✦ Connect · Kết nối
+### Kết nối · Connect
 
 <div align="center">
   <a href="https://www.behance.net/dngtrnvn12">
@@ -106,5 +106,5 @@ A 20-minute celestial cycle that gently shifts through **Day → Sunset → Nigh
 <br>
 
 <div align="center">
-  <sub>Hanoi, Vietnam &nbsp;·&nbsp; Open for freelance &amp; creative collaborations &nbsp;·&nbsp; <i>dnjiee_des_vn</i></sub>
+  <sub>Hà Nội, Việt Nam &nbsp;·&nbsp; Sẵn sàng nhận dự án tự do &amp; hợp tác sáng tạo &nbsp;·&nbsp; <i>dnjiee_des_vn</i></sub>
 </div>
